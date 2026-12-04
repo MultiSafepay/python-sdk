@@ -5,6 +5,14 @@ All notable changes to the MultiSafepay Python SDK will be documented in this fi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.1.1] - 2026-12-04
+
+### Changed
+- PTHMINT-147: Support Python 3.14+ without upper version cap
+
+### Fixed
+- PTHMINT-133: Ensure fixed-point formatting in `CartItem.add_tax_rate_percentage` to prevent `0E-10`
+
 ## [3.1.0] - 2026-07-07
 
 ### Added
