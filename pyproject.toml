@@ -9,8 +9,11 @@ repository = "https://github.com/MultiSafepay/python-sdk"
 homepage = "https://multisafepay.com"
 
 [tool.poetry.dependencies]
-python = ">=3.9,<3.14"
-pydantic = "^1.10.0"
+python = ">=3.9"
+pydantic = [
+    { version = "^1.10.0", markers = "python_version < '3.14'" },
+    { version = "^1.10.25", markers = "python_version >= '3.14'" },
+]
 requests = { version = ">=2.32.4", optional = true }
 
 [tool.poetry.extras]
